@@ -27,10 +27,30 @@
  *   / there is a variable without owner and a variable with it
  */
 
-// TODO: опиши й експортуй TestCase / define and export TestCase
+// Define and export TestCase
+export interface TestCase {
+	id: number;
+	name: string;
+	status: "passed" | "failed" | "skipped";
+	owner?: string;
+	tags: string[];
+}
 
-// TODO: firstCase (без owner / without owner) — export const firstCase: TestCase = ...
+// firstCase without owner
+export const firstCase: TestCase = {
+	id: 1,
+	name: "Login with valid credentials",
+	status: "passed",
+	tags: ["smoke", "regression"],
+};
 
-// TODO: secondCase (з owner / with owner) — export const secondCase: TestCase = ...
+// secondCase with owner
+export const secondCase: TestCase = {
+	id: 2,
+	name: "Reset password flow",
+	status: "skipped",
+	owner: "alice",
+	tags: ["auth"],
+};
 
 export {};
