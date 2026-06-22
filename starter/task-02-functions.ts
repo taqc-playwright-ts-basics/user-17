@@ -33,7 +33,7 @@
  */
 
 // TODO: додай типи параметрів і тип повернення / add parameter types and return type
-export function formatTestName(name, suite) {
+export function formatTestName(name: string, suite: string): string {
   return `[${suite}] ${name}`;
 }
 
@@ -49,7 +49,7 @@ export function withOptionalRetries(name: string, retries?: number): string {
 
 export function withDefaultRetries(name: string, retries: number = 1): string {
   // TODO: реалізуй / implement
-  return "";
+  return `[${name}] retries: ${retries}`;
 }
 
 export {};
