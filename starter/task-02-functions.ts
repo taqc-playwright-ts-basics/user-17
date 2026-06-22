@@ -38,18 +38,18 @@ export function formatTestName(name: string, suite: string): string {
 }
 
 export function sumDurations(durations: number[]): number {
-  // TODO: реалізуй / implement
-  return 0;
+  // Sum all durations and return total in milliseconds
+  return durations.reduce((sum, e) => sum + e, 0);
 }
 
 export function withOptionalRetries(name: string, retries?: number): string {
   // TODO: реалізуй / implement
-  return "";
+  return `${name} retries: ${retries ?? 0}`;
 }
 
 export function withDefaultRetries(name: string, retries: number = 1): string {
   // TODO: реалізуй / implement
-  return `[${name}] retries: ${retries}`;
+  return `${name} retries: ${retries}`;
 }
 
 export {};
