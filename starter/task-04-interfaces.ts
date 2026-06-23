@@ -39,7 +39,7 @@ export interface TestCase {
 // firstCase without owner
 export const firstCase: TestCase = {
 	id: 1,
-	name: "Login with valid credentials",
+	name: "Additional info",
 	status: "passed",
 	tags: ["smoke", "regression"],
 };
@@ -47,9 +47,9 @@ export const firstCase: TestCase = {
 // secondCase with owner
 export const secondCase: TestCase = {
 	id: 2,
-	name: "Reset password flow",
+	name: "Checkout flow",
 	status: "skipped",
-	owner: "alice",
+	owner: "Evgen",
 	tags: ["auth"],
 };
 
